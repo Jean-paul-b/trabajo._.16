@@ -1,0 +1,9 @@
+public class Producto {
+    protected String codigo;
+    protected String nombre;
+
+    public void imprimirDatos() {
+        System.out.println("Código: " + codigo);
+        System.out.println("Nombre: " + nombre);
+    }
+}
